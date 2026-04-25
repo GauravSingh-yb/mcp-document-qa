@@ -1,0 +1,7 @@
+fastmcp>=2.0
+pymupdf>=1.25
+chromadb>=1.5
+google-genai>=1.0
+cohere>=5.0
+sentence-transformers>=5.0
+python-dotenv>=1.0
